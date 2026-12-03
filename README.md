@@ -7,7 +7,7 @@ Drop in your chat export and get a set of animated story slides: how many chats 
 **🔒 Your chats never leave your device.** The export is opened and analyzed inside your browser. Nothing is uploaded, stored or sent to a server.
 
 <!-- After deploying, replace this with your live link -->
-**[Try it live →](https://YOUR-SITE.vercel.app)**
+**[Try it live →](https://ai-wrapped-sage.vercel.app.)**
 
 ![AI Wrapped landing page](docs/screenshots/landing.png)
 
@@ -90,18 +90,6 @@ npm run dev
 
 Open http://localhost:5173.
 
-## Deploy your own (free)
-
-**Vercel:** import the repo at [vercel.com/new](https://vercel.com/new) and click **Deploy**. Vercel detects Vite automatically (build command `npm run build`, output folder `dist`).
-
-**Netlify:** same idea. Use build command `npm run build` and publish directory `dist`.
-
-After deploying, put your URL in [`src/lib/brand.js`](src/lib/brand.js) so it shows on the share card and slides:
-
-```js
-export const SITE_URL = 'your-site.vercel.app';
-```
-
 ---
 
 ## Project structure
@@ -128,3 +116,6 @@ src/
 ---
 
 Not affiliated with OpenAI or Anthropic. ChatGPT and Claude are trademarks of their owners.
+
+---
+By Sai Siri Chittineni 💕
