@@ -7,7 +7,7 @@ Drop in your chat export and get a set of animated story slides: how many chats 
 **🔒 Your chats never leave your device.** The export is opened and analyzed inside your browser. Nothing is uploaded, stored or sent to a server.
 
 <!-- After deploying, replace this with your live link -->
-**[Try it live →](https://ai-wrapped-sage.vercel.app.)**
+**[Try it live →](https://ai-wrapped-sage.vercel.app)**
 
 ![AI Wrapped landing page](docs/screenshots/landing.png)
 
